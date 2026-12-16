@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/thilak004/LeetCode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/thilak004/LeetCode/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/thilak004/LeetCode/tree/master/0509-fibonacci-number) |
 | [3870-count-commas-in-range](https://github.com/thilak004/LeetCode/tree/master/3870-count-commas-in-range) |
 ## Binary Search
 |  |
@@ -169,4 +170,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/thilak004/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/thilak004/LeetCode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/thilak004/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/thilak004/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
